@@ -36,6 +36,7 @@
 | [0073-set-matrix-zeroes](https://github.com/PranavRasal/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0127-word-ladder](https://github.com/PranavRasal/DSA/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/PranavRasal/DSA/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/PranavRasal/DSA/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/PranavRasal/DSA/tree/master/0149-max-points-on-a-line) |
 | [0202-happy-number](https://github.com/PranavRasal/DSA/tree/master/0202-happy-number) |
@@ -71,6 +72,7 @@
 | [0097-interleaving-string](https://github.com/PranavRasal/DSA/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/PranavRasal/DSA/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/PranavRasal/DSA/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/PranavRasal/DSA/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/PranavRasal/DSA/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/PranavRasal/DSA/tree/master/0242-valid-anagram) |
@@ -147,6 +149,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/PranavRasal/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/PranavRasal/DSA/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/PranavRasal/DSA/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/PranavRasal/DSA/tree/master/0149-max-points-on-a-line) |
 | [0220-contains-duplicate-iii](https://github.com/PranavRasal/DSA/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
@@ -178,6 +181,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PranavRasal/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
 | [0692-top-k-frequent-words](https://github.com/PranavRasal/DSA/tree/master/0692-top-k-frequent-words) |
 ## Binary Search
@@ -253,6 +257,7 @@
 | [0118-pascals-triangle](https://github.com/PranavRasal/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PranavRasal/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/PranavRasal/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/PranavRasal/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/PranavRasal/DSA/tree/master/0322-coin-change) |
@@ -271,6 +276,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [1137-n-th-tribonacci-number](https://github.com/PranavRasal/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Minimax
 |  |
@@ -557,4 +563,8 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PranavRasal/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
