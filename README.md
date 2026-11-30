@@ -23,6 +23,7 @@
 | [0396-rotate-function](https://github.com/PranavRasal/DSA/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/PranavRasal/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/PranavRasal/DSA/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/PranavRasal/DSA/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/PranavRasal/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/PranavRasal/DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -193,6 +194,7 @@
 | [0278-first-bad-version](https://github.com/PranavRasal/DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/PranavRasal/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/PranavRasal/DSA/tree/master/0410-split-array-largest-sum) |
+| [0441-arranging-coins](https://github.com/PranavRasal/DSA/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/PranavRasal/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
