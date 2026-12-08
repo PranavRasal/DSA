@@ -6,7 +6,7 @@ public:
         for(int i = s.size() -1 ; i >= 0 ; i--){
             if(isalpha(s[i])){
                 if(!isalpha(ans[count])){
-                    while(count < s.size() && !isalpha(ans[count])) {
+                    while( !isalpha(ans[count])) {
                     count++;
                 }
                 }
