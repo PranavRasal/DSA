@@ -40,6 +40,7 @@
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/PranavRasal/DSA/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/PranavRasal/DSA/tree/master/0149-max-points-on-a-line) |
+| [0160-intersection-of-two-linked-lists](https://github.com/PranavRasal/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/PranavRasal/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PranavRasal/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PranavRasal/DSA/tree/master/0242-valid-anagram) |
@@ -225,6 +226,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/PranavRasal/DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0146-lru-cache](https://github.com/PranavRasal/DSA/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/PranavRasal/DSA/tree/master/0147-insertion-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/PranavRasal/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/PranavRasal/DSA/tree/master/0234-palindrome-linked-list) |
 | [0706-design-hashmap](https://github.com/PranavRasal/DSA/tree/master/0706-design-hashmap) |
 ## Design
@@ -374,6 +376,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranavRasal/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/PranavRasal/DSA/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/PranavRasal/DSA/tree/master/0086-partition-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/PranavRasal/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/PranavRasal/DSA/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/PranavRasal/DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/PranavRasal/DSA/tree/master/0283-move-zeroes) |
