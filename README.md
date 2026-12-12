@@ -112,6 +112,7 @@
 | [0692-top-k-frequent-words](https://github.com/PranavRasal/DSA/tree/master/0692-top-k-frequent-words) |
 | [0846-hand-of-straights](https://github.com/PranavRasal/DSA/tree/master/0846-hand-of-straights) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Sliding Window
 |  |
@@ -183,6 +184,7 @@
 | [0867-transpose-matrix](https://github.com/PranavRasal/DSA/tree/master/0867-transpose-matrix) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
+| [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3903-smallest-stable-index-i](https://github.com/PranavRasal/DSA/tree/master/3903-smallest-stable-index-i) |
@@ -208,6 +210,7 @@
 | [0633-sum-of-square-numbers](https://github.com/PranavRasal/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
+| [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 ## Interactive
 |  |
 | ------- |
@@ -286,6 +289,7 @@
 | [0940-distinct-subsequences-ii](https://github.com/PranavRasal/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/PranavRasal/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/PranavRasal/DSA/tree/master/1143-longest-common-subsequence) |
+| [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 ## Memoization
 |  |
@@ -523,6 +527,7 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/PranavRasal/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 ## Knapsack Problem
 |  |
 | ------- |
