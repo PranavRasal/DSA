@@ -122,6 +122,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/PranavRasal/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0220-contains-duplicate-iii](https://github.com/PranavRasal/DSA/tree/master/0220-contains-duplicate-iii) |
 | [0424-longest-repeating-character-replacement](https://github.com/PranavRasal/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -189,6 +190,7 @@
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
 | [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3903-smallest-stable-index-i](https://github.com/PranavRasal/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PranavRasal/DSA/tree/master/3904-smallest-stable-index-ii) |
@@ -294,6 +296,7 @@
 | [1143-longest-common-subsequence](https://github.com/PranavRasal/DSA/tree/master/1143-longest-common-subsequence) |
 | [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 ## Memoization
 |  |
 | ------- |
@@ -340,6 +343,7 @@
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PranavRasal/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Simulation
 |  |
@@ -604,4 +608,12 @@
 |  |
 | ------- |
 | [0563-binary-tree-tilt](https://github.com/PranavRasal/DSA/tree/master/0563-binary-tree-tilt) |
+## Queue
+|  |
+| ------- |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 <!---LeetCode Topics End-->
