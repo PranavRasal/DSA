@@ -27,6 +27,7 @@
 | [0633-sum-of-square-numbers](https://github.com/PranavRasal/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/PranavRasal/DSA/tree/master/1137-n-th-tribonacci-number) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/PranavRasal/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 | [3870-count-commas-in-range](https://github.com/PranavRasal/DSA/tree/master/3870-count-commas-in-range) |
 ## Hash Table
@@ -191,6 +192,7 @@
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
 | [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1191-k-concatenation-maximum-sum](https://github.com/PranavRasal/DSA/tree/master/1191-k-concatenation-maximum-sum) |
+| [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/PranavRasal/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 | [1424-diagonal-traverse-ii](https://github.com/PranavRasal/DSA/tree/master/1424-diagonal-traverse-ii) |
 | [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
