@@ -79,6 +79,7 @@
 | [0127-word-ladder](https://github.com/PranavRasal/DSA/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/PranavRasal/DSA/tree/master/0205-isomorphic-strings) |
+| [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/PranavRasal/DSA/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/PranavRasal/DSA/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/PranavRasal/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -167,6 +168,7 @@
 | [0137-single-number-ii](https://github.com/PranavRasal/DSA/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/PranavRasal/DSA/tree/master/0149-max-points-on-a-line) |
+| [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0220-contains-duplicate-iii](https://github.com/PranavRasal/DSA/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PranavRasal/DSA/tree/master/0240-search-a-2d-matrix-ii) |
@@ -204,6 +206,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PranavRasal/DSA/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
+| [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
 | [0692-top-k-frequent-words](https://github.com/PranavRasal/DSA/tree/master/0692-top-k-frequent-words) |
 ## Binary Search
@@ -331,6 +334,7 @@
 | [0073-set-matrix-zeroes](https://github.com/PranavRasal/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/PranavRasal/DSA/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/PranavRasal/DSA/tree/master/0130-surrounded-regions) |
+| [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PranavRasal/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0695-max-area-of-island](https://github.com/PranavRasal/DSA/tree/master/0695-max-area-of-island) |
@@ -423,6 +427,7 @@
 | ------- |
 | [0052-n-queens-ii](https://github.com/PranavRasal/DSA/tree/master/0052-n-queens-ii) |
 | [0113-path-sum-ii](https://github.com/PranavRasal/DSA/tree/master/0113-path-sum-ii) |
+| [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0401-binary-watch](https://github.com/PranavRasal/DSA/tree/master/0401-binary-watch) |
 ## Algorithm X
 |  |
