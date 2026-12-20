@@ -168,6 +168,7 @@
 | [0137-single-number-ii](https://github.com/PranavRasal/DSA/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/PranavRasal/DSA/tree/master/0149-max-points-on-a-line) |
+| [0152-maximum-product-subarray](https://github.com/PranavRasal/DSA/tree/master/0152-maximum-product-subarray) |
 | [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0220-contains-duplicate-iii](https://github.com/PranavRasal/DSA/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
@@ -288,6 +289,7 @@
 | [0119-pascals-triangle-ii](https://github.com/PranavRasal/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/PranavRasal/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/PranavRasal/DSA/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/PranavRasal/DSA/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/PranavRasal/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/PranavRasal/DSA/tree/master/0322-coin-change) |
