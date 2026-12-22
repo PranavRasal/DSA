@@ -484,6 +484,7 @@
 | [0404-sum-of-left-leaves](https://github.com/PranavRasal/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PranavRasal/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0563-binary-tree-tilt](https://github.com/PranavRasal/DSA/tree/master/0563-binary-tree-tilt) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/PranavRasal/DSA/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/PranavRasal/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -499,6 +500,7 @@
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/PranavRasal/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 | [0563-binary-tree-tilt](https://github.com/PranavRasal/DSA/tree/master/0563-binary-tree-tilt) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/PranavRasal/DSA/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0695-max-area-of-island](https://github.com/PranavRasal/DSA/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PranavRasal/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -531,6 +533,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/PranavRasal/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/PranavRasal/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0563-binary-tree-tilt](https://github.com/PranavRasal/DSA/tree/master/0563-binary-tree-tilt) |
+| [0671-second-minimum-node-in-a-binary-tree](https://github.com/PranavRasal/DSA/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/PranavRasal/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 ## Bracket Sequences
 |  |
