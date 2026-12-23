@@ -119,6 +119,7 @@
 | [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
 | [1424-diagonal-traverse-ii](https://github.com/PranavRasal/DSA/tree/master/1424-diagonal-traverse-ii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/PranavRasal/DSA/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 ## Sliding Window
 |  |
 | ------- |
@@ -126,6 +127,7 @@
 | [0220-contains-duplicate-iii](https://github.com/PranavRasal/DSA/tree/master/0220-contains-duplicate-iii) |
 | [0424-longest-repeating-character-replacement](https://github.com/PranavRasal/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/PranavRasal/DSA/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 ## Greedy
 |  |
 | ------- |
@@ -200,6 +202,7 @@
 | [1424-diagonal-traverse-ii](https://github.com/PranavRasal/DSA/tree/master/1424-diagonal-traverse-ii) |
 | [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PranavRasal/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/PranavRasal/DSA/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 | [3903-smallest-stable-index-i](https://github.com/PranavRasal/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PranavRasal/DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Trie
@@ -225,6 +228,7 @@
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [1095-find-in-mountain-array](https://github.com/PranavRasal/DSA/tree/master/1095-find-in-mountain-array) |
 | [1187-make-array-strictly-increasing](https://github.com/PranavRasal/DSA/tree/master/1187-make-array-strictly-increasing) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/PranavRasal/DSA/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 ## Interactive
 |  |
 | ------- |
@@ -372,6 +376,7 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/PranavRasal/DSA/tree/master/0410-split-array-largest-sum) |
+| [2968-apply-operations-to-maximize-frequency-score](https://github.com/PranavRasal/DSA/tree/master/2968-apply-operations-to-maximize-frequency-score) |
 | [3903-smallest-stable-index-i](https://github.com/PranavRasal/DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/PranavRasal/DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Divide and Conquer
