@@ -185,6 +185,7 @@
 | [0414-third-maximum-number](https://github.com/PranavRasal/DSA/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/PranavRasal/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
+| [0566-reshape-the-matrix](https://github.com/PranavRasal/DSA/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/PranavRasal/DSA/tree/master/0605-can-place-flowers) |
 | [0692-top-k-frequent-words](https://github.com/PranavRasal/DSA/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/PranavRasal/DSA/tree/master/0695-max-area-of-island) |
@@ -344,6 +345,7 @@
 | [0212-word-search-ii](https://github.com/PranavRasal/DSA/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/PranavRasal/DSA/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PranavRasal/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0566-reshape-the-matrix](https://github.com/PranavRasal/DSA/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/PranavRasal/DSA/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [0867-transpose-matrix](https://github.com/PranavRasal/DSA/tree/master/0867-transpose-matrix) |
@@ -372,6 +374,7 @@
 | [0258-add-digits](https://github.com/PranavRasal/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/PranavRasal/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/PranavRasal/DSA/tree/master/0415-add-strings) |
+| [0566-reshape-the-matrix](https://github.com/PranavRasal/DSA/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/PranavRasal/DSA/tree/master/0867-transpose-matrix) |
 ## Prefix Sum
 |  |
