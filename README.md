@@ -24,6 +24,7 @@
 | [0412-fizz-buzz](https://github.com/PranavRasal/DSA/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/PranavRasal/DSA/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/PranavRasal/DSA/tree/master/0441-arranging-coins) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [0633-sum-of-square-numbers](https://github.com/PranavRasal/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/PranavRasal/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/PranavRasal/DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -185,6 +186,7 @@
 | [0414-third-maximum-number](https://github.com/PranavRasal/DSA/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/PranavRasal/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [0566-reshape-the-matrix](https://github.com/PranavRasal/DSA/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/PranavRasal/DSA/tree/master/0605-can-place-flowers) |
 | [0692-top-k-frequent-words](https://github.com/PranavRasal/DSA/tree/master/0692-top-k-frequent-words) |
@@ -305,6 +307,7 @@
 | [0410-split-array-largest-sum](https://github.com/PranavRasal/DSA/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/PranavRasal/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0472-concatenated-words](https://github.com/PranavRasal/DSA/tree/master/0472-concatenated-words) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/PranavRasal/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PranavRasal/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0940-distinct-subsequences-ii](https://github.com/PranavRasal/DSA/tree/master/0940-distinct-subsequences-ii) |
@@ -323,16 +326,19 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PranavRasal/DSA/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [0778-swim-in-rising-water](https://github.com/PranavRasal/DSA/tree/master/0778-swim-in-rising-water) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/PranavRasal/DSA/tree/master/0292-nim-game) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 ## Matrix
 |  |
@@ -482,6 +488,7 @@
 | [0231-power-of-two](https://github.com/PranavRasal/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/PranavRasal/DSA/tree/master/0234-palindrome-linked-list) |
 | [0390-elimination-game](https://github.com/PranavRasal/DSA/tree/master/0390-elimination-game) |
+| [0486-predict-the-winner](https://github.com/PranavRasal/DSA/tree/master/0486-predict-the-winner) |
 ## Tree
 |  |
 | ------- |
