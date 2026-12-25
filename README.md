@@ -58,6 +58,7 @@
 | [0846-hand-of-straights](https://github.com/PranavRasal/DSA/tree/master/0846-hand-of-straights) |
 | [0895-maximum-frequency-stack](https://github.com/PranavRasal/DSA/tree/master/0895-maximum-frequency-stack) |
 | [1189-maximum-number-of-balloons](https://github.com/PranavRasal/DSA/tree/master/1189-maximum-number-of-balloons) |
+| [2262-total-appeal-of-a-string](https://github.com/PranavRasal/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PranavRasal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## String
 |  |
@@ -102,6 +103,7 @@
 | [1143-longest-common-subsequence](https://github.com/PranavRasal/DSA/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/PranavRasal/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/PranavRasal/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [2262-total-appeal-of-a-string](https://github.com/PranavRasal/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/PranavRasal/DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Sorting
 |  |
@@ -317,6 +319,7 @@
 | [1191-k-concatenation-maximum-sum](https://github.com/PranavRasal/DSA/tree/master/1191-k-concatenation-maximum-sum) |
 | [1406-stone-game-iii](https://github.com/PranavRasal/DSA/tree/master/1406-stone-game-iii) |
 | [1425-constrained-subsequence-sum](https://github.com/PranavRasal/DSA/tree/master/1425-constrained-subsequence-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/PranavRasal/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Memoization
 |  |
 | ------- |
